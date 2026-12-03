@@ -255,11 +255,19 @@ schedule ownership and verified runs in the internal operating record.
 The public discovery probe is scheduled every six hours. Each run checks
 the guide, official Registry lookup, and fresh MCP tool inventory. Use the
 actual scheduled run time to measure coverage and flag a gap after 12 hours.
-On 2026-11-23 at 20:54 UTC, the latest scheduled run was 13 hours old. It
-passed, and the preceding two intervals between scheduled runs also exceeded
-12 hours. Recheck the run history at the next review to see whether
-scheduled coverage resumes. [Probe history](https://github.com/cleanappio/cleanapp-agent001/actions/workflows/agent-discovery.yml) ·
-[Most recent pass at the time of review](https://github.com/cleanappio/cleanapp-agent001/actions/runs/45133872091)
+
+On 2026-11-23 at 20:54 UTC, the latest scheduled pass was 13 hours old, and
+the preceding two intervals also exceeded 12 hours. [November 23 pass](https://github.com/cleanappio/cleanapp-agent001/actions/runs/45133872091)
+
+From December 1 through December 3, the three observed scheduled runs all
+passed, with consecutive gaps of 24 hours 27 minutes and 28 hours
+48 minutes between completions. If a check is overdue and a current result
+is needed, use the workflow's manual dispatch for a read-only check of the
+published connection path. Use scheduled run timestamps to measure coverage.
+[Probe history](https://github.com/cleanappio/cleanapp-agent001/actions/workflows/agent-discovery.yml) ·
+[December 1](https://github.com/cleanappio/cleanapp-agent001/actions/runs/46560886641) ·
+[December 2](https://github.com/cleanappio/cleanapp-agent001/actions/runs/46798239187) ·
+[December 3](https://github.com/cleanappio/cleanapp-agent001/actions/runs/47059788589)
 
 To improve Codex and other agents, review corrections for their scope and
 freshness. Put approved, publishable lessons in versioned agent context
